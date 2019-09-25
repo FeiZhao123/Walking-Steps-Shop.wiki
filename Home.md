@@ -1,6 +1,6 @@
-# What's the LiRen Massage Reservation app?
+# What's the XingBu SportsShoe Mall app?
 
-LiRen Massage Reservation providing regular massage service.You can use its convenient call service and you can cancel an appointment at any time.Our staff are experienced and we will arrange masseurs according to your gender.
+XingBu SportsShoe Mall providing regular massage service.You can use its convenient call service and you can cancel an appointment at any time.Our staff are experienced and we will arrange masseurs according to your gender.
 
 # Any Problem?
 
