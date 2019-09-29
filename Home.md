@@ -1,6 +1,6 @@
 # What's the XingBu SportsShoe Mall app?
 
-XingBu SportsShoe Mall providing regular massage service.You can use its convenient call service and you can cancel an appointment at any time.Our staff are experienced and we will arrange masseurs according to your gender.
+XingBu SportsShoe Mall focus on high quality sports shoes.We have strict quality assurance and professional services.All for the best shopping experience of customers.
 
 # Any Problem?
 
