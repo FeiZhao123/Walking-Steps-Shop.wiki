@@ -1,6 +1,6 @@
 # What's the XingBu SportsShoe Mall app?
 
-XingBu SportsShoe Mall focus on high quality sports shoes.We have strict quality assurance and professional services.All for the best shopping experience of customers.
+XB Walking Steps Shoe Mall focus on high quality sports shoes.We have strict quality assurance and professional services.All for the best shopping experience of customers.
 
 # Any Problem?
 
